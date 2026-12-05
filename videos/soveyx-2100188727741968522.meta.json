@@ -1,0 +1,446 @@
+{
+  "source_url": "https://x.com/SoveyX/status/2100188727741968522",
+  "post_id": "2100188727741968522",
+  "retrieved_at_new_york": "2026-09-24T21:37:05-04:00",
+  "retrieval_method": "yt-dlp 2026.08.19 (guest token, no login) for video + yt-dlp info json; api.fxtwitter.com (v1 status, v2 status, v2 conversation), api.vxtwitter.com, cdn.syndication.twimg.com/tweet-result for metadata. No login; read-only.",
+  "author": {
+    "handle": "@SoveyX",
+    "display_name": "Sovey",
+    "user_id": "1906652192372604928",
+    "bio": "🇺🇸🇰🇷 Christian | Mathematician | Host of Sovey Pod | Original Content & Commentary",
+    "location": "Texas",
+    "followers_at_retrieval": 168121,
+    "verified_type": "individual",
+    "joined": "Mon Mar 31 10:18:28 +0000 2025"
+  },
+  "text": "Episodes 1-3 of Lost Hope Estates.",
+  "raw_text_with_tco": "Episodes 1-3 of Lost Hope Estates. https://t.co/CU3xHEMqYB",
+  "lang": "en",
+  "source_client": "Twitter for iPhone",
+  "created_at_original": "Wed Sep 16 11:43:06 +0000 2026",
+  "created_at_utc_iso": "2026-09-16T11:43:06Z",
+  "created_at_new_york": "2026-09-16T07:43:06-04:00",
+  "created_at_new_york_human": "Wed Sep 16 2026 07:43:06 AM EDT",
+  "engagement_at_retrieval": {
+    "likes": 7760,
+    "reposts": 874,
+    "quotes": 77,
+    "replies": 155,
+    "bookmarks": 3499,
+    "views": 175677,
+    "note": "Counts from fxtwitter at retrieval time (views were 175,677 in first fetch, 175,685 minutes later); they change over time."
+  },
+  "quoted_post": null,
+  "quoted_post_note": "No quoted post (fxtwitter quote=null, vxtwitter qrt=null).",
+  "is_reply": false,
+  "community_note": null,
+  "possibly_sensitive": false,
+  "edit_info": "Syndication edit_control shows a single edit_tweet_id (no edits).",
+  "media": [
+    {
+      "media_id": "2100188531817627648",
+      "type": "video",
+      "duration_s_reported": 227.466,
+      "width": 1440,
+      "height": 1080,
+      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2100188531817627648/img/aHgWlls_iy_ReQ8c.jpg",
+      "variants": [
+        {
+          "url": "https://video.twimg.com/amplify_video/2100188531817627648/pl/wNKjCyFax5iK_4NL.m3u8?tag=29",
+          "bitrate": null,
+          "container": "m3u8"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2100188531817627648/vid/avc1/360x270/IU8yicsZ196ayVCK.mp4?tag=29",
+          "bitrate": 256000,
+          "container": "mp4"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2100188531817627648/vid/avc1/480x360/_L-G00ubqycJaHOR.mp4?tag=29",
+          "bitrate": 832000,
+          "container": "mp4"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2100188531817627648/vid/avc1/960x720/_8mFZnEyn5-RFjFb.mp4?tag=29",
+          "bitrate": 2176000,
+          "container": "mp4"
+        },
+        {
+          "url": "https://video.twimg.com/amplify_video/2100188531817627648/vid/avc1/1440x1080/b7DF5uiF8kX-8C6h.mp4?tag=29",
+          "bitrate": 10368000,
+          "container": "mp4"
+        }
+      ],
+      "local_file": "videos/soveyx-2100188727741968522.mp4",
+      "local_file_source": "yt-dlp HLS hls-2846 (1440x1080) + hls-audio-128000, merged. The direct 1440x1080 progressive MP4 (advertised 10.37 Mbps) was also downloaded for comparison and was effectively identical (~2.72 Mbps video, same duration), so it was not kept."
+    }
+  ],
+  "number_of_videos": 1,
+  "on_screen_text_observed": "First frame title card: \"LOST HOPE ESTATES / LOT 14 - 2:47 A.M.\"; end card ~221s: \"EPISODE FOUR / COMING SOON\"; \"Sovey\" watermark top-right. (Observed from extracted frames, not post text.)",
+  "author_statements_about_tools_prompts_process": {
+    "summary": "No author reply in the collected replies names any AI tool, model, prompt, or specific workflow. The only process-related remarks are about effort/story planning (listed below, verbatim). The post text itself mentions no tools.",
+    "process_related_verbatim": [
+      {
+        "id": "2100223435158778021",
+        "url": "https://x.com/SoveyX/status/2100223435158778021",
+        "text": "@merican_great Thank you, Dylan! \n\nI think I’m gonna take a break from them today, it takes a lot of effort.",
+        "created_at_utc": "2026-09-16T14:01:01Z",
+        "created_at_new_york": "2026-09-16T10:01:01-04:00",
+        "in_reply_to_status": "2100190766345654659",
+        "in_reply_to_text": "@SoveyX These are really great Sovey. Thank you, I love that you’re doing this series like this. I appreciate how much work you have put into this. I don’t know how you do the things you do.",
+        "in_reply_to_author": "merican_great"
+      },
+      {
+        "id": "2100223841175760956",
+        "url": "https://x.com/SoveyX/status/2100223841175760956",
+        "text": "@RandalJeansonne Thx Randal! \nI needed to tell that backstory to make a later episode make sense.",
+        "created_at_utc": "2026-09-16T14:02:38Z",
+        "created_at_new_york": "2026-09-16T10:02:38-04:00",
+        "in_reply_to_status": "2100197838495854825",
+        "in_reply_to_text": "@SoveyX The Breaking Bad twist was spot on. Totally gnarly!! 🤣🤣🤣",
+        "in_reply_to_author": "RandalJeansonne"
+      },
+      {
+        "id": "2100251151601963512",
+        "url": "https://x.com/SoveyX/status/2100251151601963512",
+        "text": "@bobpickettsr Yeah, I think I will when I am done.",
+        "created_at_utc": "2026-09-16T15:51:09Z",
+        "created_at_new_york": "2026-09-16T11:51:09-04:00",
+        "in_reply_to_status": "2100242060637024648",
+        "in_reply_to_text": "@SoveyX Can you make these into a youtube - all in 1 - video?",
+        "in_reply_to_author": "bobpickettsr"
+      },
+      {
+        "id": "2100266546526335367",
+        "url": "https://x.com/SoveyX/status/2100266546526335367",
+        "text": "@CivicsUnbound I’ve seen too many horror movies 😆",
+        "created_at_utc": "2026-09-16T16:52:20Z",
+        "created_at_new_york": "2026-09-16T12:52:20-04:00",
+        "in_reply_to_status": "2100265621501984901",
+        "in_reply_to_text": "@SoveyX WTF goes on in your head?",
+        "in_reply_to_author": "CivicsUnbound"
+      },
+      {
+        "id": "2100270655040045078",
+        "url": "https://x.com/SoveyX/status/2100270655040045078",
+        "text": "@orion311976 More coming!",
+        "created_at_utc": "2026-09-16T17:08:39Z",
+        "created_at_new_york": "2026-09-16T13:08:39-04:00",
+        "in_reply_to_status": "2100244277297311983",
+        "in_reply_to_text": "@SoveyX Dang i got into this!!!! What happens next.......",
+        "in_reply_to_author": "orion311976"
+      },
+      {
+        "id": "2100270769062244486",
+        "url": "https://x.com/SoveyX/status/2100270769062244486",
+        "text": "@GeekCurio_ Thank you, Andy! \n\nProbably gonna take a day off from creating these specific videos today, I don’t wanna get burnt out \n\nBut I’ll get back to it the next day!",
+        "created_at_utc": "2026-09-16T17:09:07Z",
+        "created_at_new_york": "2026-09-16T13:09:07-04:00",
+        "in_reply_to_status": "2100207011564536028",
+        "in_reply_to_text": "@SoveyX Very entertaining, and very good. Looking forward to Part 4",
+        "in_reply_to_author": "GeekCurio_"
+      }
+    ],
+    "coverage_caveat": "Post reports 155 replies. Collected 106 unique replies (fxtwitter v2 conversation, first page with ranking_mode=likes and ranking_mode=recency); pagination via cursor returns HTTP 404 (known fxtwitter bug, GitHub FxEmbed/FxEmbed#2087), so some replies (possibly including author replies) were NOT seen. X search for from:SoveyX conversation_id was not possible without login."
+  },
+  "all_author_replies_collected": [
+    {
+      "id": "2100222831355101220",
+      "url": "https://x.com/SoveyX/status/2100222831355101220",
+      "text": "@TheSkalez Thx my friend! \n\nYeah, it was an awesome show.",
+      "created_at_utc": "2026-09-16T13:58:37Z",
+      "created_at_new_york": "2026-09-16T09:58:37-04:00",
+      "in_reply_to_status": "2100194575625179545",
+      "in_reply_to_text": "@SoveyX That's incredible! Of course I'm a little biased. Breaking Bad is my favorite TV show of all time. 😊",
+      "in_reply_to_author": "TheSkalez"
+    },
+    {
+      "id": "2100222947650588959",
+      "url": "https://x.com/SoveyX/status/2100222947650588959",
+      "text": "@tranfanatic Thank you, cousin, have a great day!",
+      "created_at_utc": "2026-09-16T13:59:05Z",
+      "created_at_new_york": "2026-09-16T09:59:05-04:00",
+      "in_reply_to_status": "2100194982183280747",
+      "in_reply_to_text": "@SoveyX This is a nice recap and it’s even better when watching them continuously together. Looking forward to episode 4. Good morning and happy hump day, Sovey! Hope you have a fantastic day. Let’s go, my friend!",
+      "in_reply_to_author": "tranfanatic"
+    },
+    {
+      "id": "2100222971231060136",
+      "url": "https://x.com/SoveyX/status/2100222971231060136",
+      "text": "@ThatF95046 🙏",
+      "created_at_utc": "2026-09-16T13:59:11Z",
+      "created_at_new_york": "2026-09-16T09:59:11-04:00",
+      "in_reply_to_status": "2100192304518545773",
+      "in_reply_to_text": "@SoveyX Your mind is a dark and twisted place, Sovey…but FUNNY! 😂😅😆",
+      "in_reply_to_author": "ThatF95046"
+    },
+    {
+      "id": "2100223165431452008",
+      "url": "https://x.com/SoveyX/status/2100223165431452008",
+      "text": "@TheLesleyPerry 🙏",
+      "created_at_utc": "2026-09-16T13:59:57Z",
+      "created_at_new_york": "2026-09-16T09:59:57-04:00",
+      "in_reply_to_status": "2100207409306239326",
+      "in_reply_to_text": "@SoveyX Good morning. It’s great seeing the episodes together. Love it.",
+      "in_reply_to_author": "TheLesleyPerry"
+    },
+    {
+      "id": "2100223254799458802",
+      "url": "https://x.com/SoveyX/status/2100223254799458802",
+      "text": "@HarryPoulter7 🙏",
+      "created_at_utc": "2026-09-16T14:00:18Z",
+      "created_at_new_york": "2026-09-16T10:00:18-04:00",
+      "in_reply_to_status": "2100197557817274530",
+      "in_reply_to_text": "@SoveyX Yikes!  Brilliant and creepy.",
+      "in_reply_to_author": "HarryPoulter7"
+    },
+    {
+      "id": "2100223311925916095",
+      "url": "https://x.com/SoveyX/status/2100223311925916095",
+      "text": "@CyberNatha20050 😆",
+      "created_at_utc": "2026-09-16T14:00:32Z",
+      "created_at_new_york": "2026-09-16T10:00:32-04:00",
+      "in_reply_to_status": "2100213352362336606",
+      "in_reply_to_text": "@SoveyX Sonic really needs a shower.",
+      "in_reply_to_author": "CyberNatha20050"
+    },
+    {
+      "id": "2100223342993166797",
+      "url": "https://x.com/SoveyX/status/2100223342993166797",
+      "text": "@gags_MN Thx, sis!",
+      "created_at_utc": "2026-09-16T14:00:39Z",
+      "created_at_new_york": "2026-09-16T10:00:39-04:00",
+      "in_reply_to_status": "2100194433824124931",
+      "in_reply_to_text": "@SoveyX Love it😂",
+      "in_reply_to_author": "gags_MN"
+    },
+    {
+      "id": "2100223435158778021",
+      "url": "https://x.com/SoveyX/status/2100223435158778021",
+      "text": "@merican_great Thank you, Dylan! \n\nI think I’m gonna take a break from them today, it takes a lot of effort.",
+      "created_at_utc": "2026-09-16T14:01:01Z",
+      "created_at_new_york": "2026-09-16T10:01:01-04:00",
+      "in_reply_to_status": "2100190766345654659",
+      "in_reply_to_text": "@SoveyX These are really great Sovey. Thank you, I love that you’re doing this series like this. I appreciate how much work you have put into this. I don’t know how you do the things you do.",
+      "in_reply_to_author": "merican_great"
+    },
+    {
+      "id": "2100223545578033258",
+      "url": "https://x.com/SoveyX/status/2100223545578033258",
+      "text": "@morales_wa54023 @The_Guv Thx Wayne!",
+      "created_at_utc": "2026-09-16T14:01:28Z",
+      "created_at_new_york": "2026-09-16T10:01:28-04:00",
+      "in_reply_to_status": "2100193566941163656",
+      "in_reply_to_text": "@SoveyX @The_Guv I can’t wait for episode 4.\nBring it on !!\nSovey Rocks 🪨",
+      "in_reply_to_author": "morales_wa54023"
+    },
+    {
+      "id": "2100223590431895899",
+      "url": "https://x.com/SoveyX/status/2100223590431895899",
+      "text": "@Steve1834196 @DogMom1227 Thx Steve!",
+      "created_at_utc": "2026-09-16T14:01:38Z",
+      "created_at_new_york": "2026-09-16T10:01:38-04:00",
+      "in_reply_to_status": "2100200000445714860",
+      "in_reply_to_text": "@SoveyX @DogMom1227 This stuff was the best yet",
+      "in_reply_to_author": "Steve1834196"
+    },
+    {
+      "id": "2100223670836678663",
+      "url": "https://x.com/SoveyX/status/2100223670836678663",
+      "text": "@Darth_Phantom7",
+      "created_at_utc": "2026-09-16T14:01:58Z",
+      "created_at_new_york": "2026-09-16T10:01:58-04:00",
+      "in_reply_to_status": "2100196492078436596",
+      "in_reply_to_text": "@SoveyX Grew up with these characters and have a lot of fond memories of them.\n\nMy brother and I shared many concepts about Mario. \n\nThat Breaking Bad reference felt a little too close to one of our conversations… you sure you haven’t been listening in?",
+      "in_reply_to_author": "Darth_Phantom7",
+      "media": [
+        "gif: https://video.twimg.com/tweet_video/HSV-S6CXgAAzrza.mp4"
+      ]
+    },
+    {
+      "id": "2100223705775215056",
+      "url": "https://x.com/SoveyX/status/2100223705775215056",
+      "text": "@JeffW701 Gm Jeff!",
+      "created_at_utc": "2026-09-16T14:02:06Z",
+      "created_at_new_york": "2026-09-16T10:02:06-04:00",
+      "in_reply_to_status": "2100195696083149181",
+      "in_reply_to_text": "@SoveyX I love this stuff. It’s way beyond my understanding and imagination, but I feel you’re just getting started. Good morning, Sovey.",
+      "in_reply_to_author": "JeffW701"
+    },
+    {
+      "id": "2100223731700236378",
+      "url": "https://x.com/SoveyX/status/2100223731700236378",
+      "text": "@dinoxDNA Thx!",
+      "created_at_utc": "2026-09-16T14:02:12Z",
+      "created_at_new_york": "2026-09-16T10:02:12-04:00",
+      "in_reply_to_status": "2100190077833888174",
+      "in_reply_to_text": "@SoveyX These have been incredible, and disturbing",
+      "in_reply_to_author": "dinoxDNA"
+    },
+    {
+      "id": "2100223841175760956",
+      "url": "https://x.com/SoveyX/status/2100223841175760956",
+      "text": "@RandalJeansonne Thx Randal! \nI needed to tell that backstory to make a later episode make sense.",
+      "created_at_utc": "2026-09-16T14:02:38Z",
+      "created_at_new_york": "2026-09-16T10:02:38-04:00",
+      "in_reply_to_status": "2100197838495854825",
+      "in_reply_to_text": "@SoveyX The Breaking Bad twist was spot on. Totally gnarly!! 🤣🤣🤣",
+      "in_reply_to_author": "RandalJeansonne"
+    },
+    {
+      "id": "2100226171963138215",
+      "url": "https://x.com/SoveyX/status/2100226171963138215",
+      "text": "@merican_great 🙏",
+      "created_at_utc": "2026-09-16T14:11:54Z",
+      "created_at_new_york": "2026-09-16T10:11:54-04:00",
+      "in_reply_to_status": "2100224169287790749",
+      "in_reply_to_text": "@SoveyX I appreciate your efforts a lot, but we don’t want to burn out our genius. You have a great day.",
+      "in_reply_to_author": "merican_great"
+    },
+    {
+      "id": "2100226242171588618",
+      "url": "https://x.com/SoveyX/status/2100226242171588618",
+      "text": "@TheChadLedger Bahaha",
+      "created_at_utc": "2026-09-16T14:12:11Z",
+      "created_at_new_york": "2026-09-16T10:12:11-04:00",
+      "in_reply_to_status": "2100224063352271013",
+      "in_reply_to_text": "@SoveyX Sheer brilliance! This is now available at the adults only section of Dave & Buster’s",
+      "in_reply_to_author": "TheChadLedger"
+    },
+    {
+      "id": "2100251151601963512",
+      "url": "https://x.com/SoveyX/status/2100251151601963512",
+      "text": "@bobpickettsr Yeah, I think I will when I am done.",
+      "created_at_utc": "2026-09-16T15:51:09Z",
+      "created_at_new_york": "2026-09-16T11:51:09-04:00",
+      "in_reply_to_status": "2100242060637024648",
+      "in_reply_to_text": "@SoveyX Can you make these into a youtube - all in 1 - video?",
+      "in_reply_to_author": "bobpickettsr"
+    },
+    {
+      "id": "2100264319023726752",
+      "url": "https://x.com/SoveyX/status/2100264319023726752",
+      "text": "@smsamford01 Thx, sis!!!",
+      "created_at_utc": "2026-09-16T16:43:29Z",
+      "created_at_new_york": "2026-09-16T12:43:29-04:00",
+      "in_reply_to_status": "2100239843523428373",
+      "in_reply_to_text": "@SoveyX I absolutely love all these vides. This is great original content.  You deserve milliions of followers and subscribers.. Truly.",
+      "in_reply_to_author": "smsamford01"
+    },
+    {
+      "id": "2100264352506855803",
+      "url": "https://x.com/SoveyX/status/2100264352506855803",
+      "text": "@MayoMonkey Hi Monkey!",
+      "created_at_utc": "2026-09-16T16:43:37Z",
+      "created_at_new_york": "2026-09-16T12:43:37-04:00",
+      "in_reply_to_status": "2100244710162149524",
+      "in_reply_to_text": "@SoveyX G'morning Sovey ☕️ 💞💞",
+      "in_reply_to_author": "MayoMonkey"
+    },
+    {
+      "id": "2100266546526335367",
+      "url": "https://x.com/SoveyX/status/2100266546526335367",
+      "text": "@CivicsUnbound I’ve seen too many horror movies 😆",
+      "created_at_utc": "2026-09-16T16:52:20Z",
+      "created_at_new_york": "2026-09-16T12:52:20-04:00",
+      "in_reply_to_status": "2100265621501984901",
+      "in_reply_to_text": "@SoveyX WTF goes on in your head?",
+      "in_reply_to_author": "CivicsUnbound"
+    },
+    {
+      "id": "2100268647314845747",
+      "url": "https://x.com/SoveyX/status/2100268647314845747",
+      "text": "@Q_X_Factor 🙏",
+      "created_at_utc": "2026-09-16T17:00:41Z",
+      "created_at_new_york": "2026-09-16T13:00:41-04:00",
+      "in_reply_to_status": "2100267622893834566",
+      "in_reply_to_text": "@SoveyX Wow! What a masterpiece Sovey! I love this! ❤️",
+      "in_reply_to_author": "Q_X_Factor"
+    },
+    {
+      "id": "2100270388471070854",
+      "url": "https://x.com/SoveyX/status/2100270388471070854",
+      "text": "@joebec114 Thx Joe!",
+      "created_at_utc": "2026-09-16T17:07:36Z",
+      "created_at_new_york": "2026-09-16T13:07:36-04:00",
+      "in_reply_to_status": "2100241355913974049",
+      "in_reply_to_text": "@SoveyX Sovey,If they have awards on X for best entertainment videos you should win 🏆",
+      "in_reply_to_author": "joebec114"
+    },
+    {
+      "id": "2100270582239563856",
+      "url": "https://x.com/SoveyX/status/2100270582239563856",
+      "text": "@BigRedAlv Thank you, have a great day, big red!",
+      "created_at_utc": "2026-09-16T17:08:22Z",
+      "created_at_new_york": "2026-09-16T13:08:22-04:00",
+      "in_reply_to_status": "2100190164383363344",
+      "in_reply_to_text": "@SoveyX Good morning, Sovey!\n\nAttaching the videos was an excellent idea. \n\nThese videos keep getting better even when I think they can't possibly improve! Hope you don't tire of these heartfelt compliments, but I can't help it!\n\nI hope you have a blessed and productive day at work. 🙏",
+      "in_reply_to_author": "BigRedAlv"
+    },
+    {
+      "id": "2100270617421320201",
+      "url": "https://x.com/SoveyX/status/2100270617421320201",
+      "text": "@leon_brandy 🙏",
+      "created_at_utc": "2026-09-16T17:08:30Z",
+      "created_at_new_york": "2026-09-16T13:08:30-04:00",
+      "in_reply_to_status": "2100256592159740212",
+      "in_reply_to_text": "@SoveyX I look forward to every episode. This is better than any cartoon out!!",
+      "in_reply_to_author": "leon_brandy"
+    },
+    {
+      "id": "2100270655040045078",
+      "url": "https://x.com/SoveyX/status/2100270655040045078",
+      "text": "@orion311976 More coming!",
+      "created_at_utc": "2026-09-16T17:08:39Z",
+      "created_at_new_york": "2026-09-16T13:08:39-04:00",
+      "in_reply_to_status": "2100244277297311983",
+      "in_reply_to_text": "@SoveyX Dang i got into this!!!! What happens next.......",
+      "in_reply_to_author": "orion311976"
+    },
+    {
+      "id": "2100270769062244486",
+      "url": "https://x.com/SoveyX/status/2100270769062244486",
+      "text": "@GeekCurio_ Thank you, Andy! \n\nProbably gonna take a day off from creating these specific videos today, I don’t wanna get burnt out \n\nBut I’ll get back to it the next day!",
+      "created_at_utc": "2026-09-16T17:09:07Z",
+      "created_at_new_york": "2026-09-16T13:09:07-04:00",
+      "in_reply_to_status": "2100207011564536028",
+      "in_reply_to_text": "@SoveyX Very entertaining, and very good. Looking forward to Part 4",
+      "in_reply_to_author": "GeekCurio_"
+    },
+    {
+      "id": "2100270797054947436",
+      "url": "https://x.com/SoveyX/status/2100270797054947436",
+      "text": "@JeffXmemes Thx Jeff!",
+      "created_at_utc": "2026-09-16T17:09:13Z",
+      "created_at_new_york": "2026-09-16T13:09:13-04:00",
+      "in_reply_to_status": "2100188976069988700",
+      "in_reply_to_text": "@SoveyX Amazing work",
+      "in_reply_to_author": "JeffXmemes"
+    },
+    {
+      "id": "2100274219598680480",
+      "url": "https://x.com/SoveyX/status/2100274219598680480",
+      "text": "@QuokkaX 🙏",
+      "created_at_utc": "2026-09-16T17:22:49Z",
+      "created_at_new_york": "2026-09-16T13:22:49-04:00",
+      "in_reply_to_status": "2100272240394981858",
+      "in_reply_to_text": "@SoveyX Love this",
+      "in_reply_to_author": "QuokkaX"
+    }
+  ],
+  "non_author_replies_mentioning_ai": [
+    {
+      "author": "@krashkazui",
+      "id": "2100663085614637501",
+      "text": "@SoveyX Why does AI make everything so filthy and gross?",
+      "author_replied": false
+    },
+    {
+      "author": "@AustinRn8dy",
+      "id": "2101669025109459393",
+      "text": "@SoveyX AI is out of control…",
+      "author_replied": false
+    }
+  ],
+  "raw_api_responses_dir": "videos/raw/"
+}

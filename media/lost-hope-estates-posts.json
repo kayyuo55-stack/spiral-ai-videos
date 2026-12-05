@@ -1,0 +1,141 @@
+{
+ "fetched": "2026-09-24 via api.fxtwitter.com/2/status",
+ "posts": [
+  {
+   "id": "2099471450088317183",
+   "url": "https://x.com/SoveyX/status/2099471450088317183",
+   "created_at": "Mon Sep 14 12:12:54 +0000 2026",
+   "text": "Where ’80s video game celebrities end up when the quarters stop coming.",
+   "replying_to": null,
+   "views": 179857,
+   "likes": 1392,
+   "reposts": 225,
+   "replies": 163,
+   "bookmarks": 246,
+   "quote_url": null,
+   "video_durations_s": [
+    55.591
+   ]
+  },
+  {
+   "id": "2099532603975979485",
+   "url": "https://x.com/SoveyX/status/2099532603975979485",
+   "created_at": "Mon Sep 14 16:15:54 +0000 2026",
+   "text": "Somewhere, Pac-Man’s mother is calling every woman in her church to say she knew this would happen.",
+   "replying_to": null,
+   "views": 22776,
+   "likes": 512,
+   "reposts": 74,
+   "replies": 47,
+   "bookmarks": 29,
+   "quote_url": "https://x.com/SoveyX/status/2099471450088317183",
+   "video_durations_s": [
+    26.261
+   ]
+  },
+  {
+   "id": "2099536729598242835",
+   "url": "https://x.com/SoveyX/status/2099536729598242835",
+   "created_at": "Mon Sep 14 16:32:18 +0000 2026",
+   "text": "I made this shorter clip because it’s more algorithm friendly.\n\nThe full scene is below",
+   "replying_to": {
+    "screen_name": "SoveyX",
+    "status": "2099532603975979485",
+    "url": "https://x.com/SoveyX/status/2099532603975979485",
+    "profile_url": "https://x.com/SoveyX"
+   },
+   "views": 2800,
+   "likes": 43,
+   "reposts": 4,
+   "replies": 6,
+   "bookmarks": 1,
+   "quote_url": null,
+   "video_durations_s": []
+  },
+  {
+   "id": "2099642436611903526",
+   "url": "https://x.com/SoveyX/status/2099642436611903526",
+   "created_at": "Mon Sep 14 23:32:21 +0000 2026",
+   "text": "EPISODE TWO: THE GRAVEYARD SHIFT\n\nPac-Man, a fugitive?",
+   "replying_to": null,
+   "views": 188391,
+   "likes": 2360,
+   "reposts": 304,
+   "replies": 154,
+   "bookmarks": 716,
+   "quote_url": "https://x.com/SoveyX/status/2099471450088317183",
+   "video_durations_s": [
+    71.701
+   ]
+  },
+  {
+   "id": "2100002999326183839",
+   "url": "https://x.com/SoveyX/status/2100002999326183839",
+   "created_at": "Tue Sep 15 23:25:05 +0000 2026",
+   "text": "EPISODE THREE:  MARIO BREAKS BAD",
+   "replying_to": null,
+   "views": 87727,
+   "likes": 1969,
+   "reposts": 223,
+   "replies": 118,
+   "bookmarks": 588,
+   "quote_url": "https://x.com/SoveyX/status/2099642436611903526",
+   "video_durations_s": [
+    105.258
+   ]
+  },
+  {
+   "id": "2100044534734332267",
+   "url": "https://x.com/SoveyX/status/2100044534734332267",
+   "created_at": "Wed Sep 16 02:10:08 +0000 2026",
+   "text": "I deleted this scene. \nIf you know breaking bad, you know that an important arc is Walter’s cancer. \n\nI didn’t want to be insensitive to people who’ve lost loved ones to cancer, so I deleted it. \n\nI’ve lost them too.",
+   "replying_to": {
+    "screen_name": "SoveyX",
+    "status": "2100002999326183839",
+    "url": "https://x.com/SoveyX/status/2100002999326183839",
+    "profile_url": "https://x.com/SoveyX"
+   },
+   "views": 2989,
+   "likes": 67,
+   "reposts": 10,
+   "replies": 7,
+   "bookmarks": 9,
+   "quote_url": null,
+   "video_durations_s": [
+    10.053
+   ]
+  },
+  {
+   "id": "2100188727741968522",
+   "url": "https://x.com/SoveyX/status/2100188727741968522",
+   "created_at": "Wed Sep 16 11:43:06 +0000 2026",
+   "text": "Episodes 1-3 of Lost Hope Estates.",
+   "replying_to": null,
+   "views": 175671,
+   "likes": 7760,
+   "reposts": 874,
+   "replies": 155,
+   "bookmarks": 3499,
+   "quote_url": null,
+   "video_durations_s": [
+    227.466
+   ]
+  },
+  {
+   "id": "2101812825198854622",
+   "url": "https://x.com/SoveyX/status/2101812825198854622",
+   "created_at": "Sun Sep 20 23:16:41 +0000 2026",
+   "text": "LOST HOPE ESTATES, EPISODE FOUR: \nTHE BOWSERANOS\n\nHe is the OG final boss. \nNow he owns the park.\n\nNew here? \nEpisodes 1-3 are below. 👇🏻",
+   "replying_to": null,
+   "views": 15398,
+   "likes": 388,
+   "reposts": 84,
+   "replies": 86,
+   "bookmarks": 69,
+   "quote_url": "https://x.com/SoveyX/status/2100188727741968522",
+   "video_durations_s": [
+    140.3
+   ]
+  }
+ ]
+}

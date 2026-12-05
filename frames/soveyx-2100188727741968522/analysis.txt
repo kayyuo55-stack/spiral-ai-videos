@@ -1,0 +1,8 @@
+Video: videos/soveyx-2100188727741968522.mp4
+ffprobe: container mp4; duration 227.532s; video h264 High, 1440x1080 (4:3), 30/1 fps CFR, 6823 frames, ~2.72 Mb/s; audio AAC-LC 44.1 kHz stereo 128 kb/s (present).
+Frames: 1 per second (video > 60s), t000.000s.jpg .. t226.000s.jpg (227 frames), JPEG q2.
+Scene detection: select='gt(scene,0.3)' -> 86 detections, see scene_cuts_0.3.txt.
+First vs last frame (first_frame.png = frame 0, last_frame.png = final decoded frame):
+  SSIM All: 0.205 (R 0.053, G 0.278, B 0.284)
+  PSNR average: 13.48 dB
+  -> NOT near-identical; not a seamless loop. First frame is the "LOST HOPE ESTATES / LOT 14 - 2:47 A.M." title shot; last frame is black (only "Sovey" watermark), after an "EPISODE FOUR / COMING SOON" end card (~221s).
